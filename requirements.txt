@@ -1,0 +1,7 @@
+groq>=0.11.0
+python-dotenv>=1.0.0
+
+# Backend local (EA_BACKEND=hf) — à installer seulement si besoin :
+# torch
+# transformers>=4.44
+# accelerate
