@@ -1,4 +1,4 @@
-# EA — Économie Artificielle
+# EA Économie Artificielle
 
 Une économie miniature peuplée d'agents dont les décisions ne sont pas codées,
 mais produites par des LLM hétérogènes. L'idée : si on contraint assez le monde
